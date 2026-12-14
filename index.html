@@ -268,6 +268,7 @@
 
       /* Focus pills (research interests style) */
       .focus-pills {
+        justify-content: center;
         display: flex;
         flex-wrap: wrap;
         gap: 12px;
@@ -671,6 +672,9 @@
       .credentials-column .award-row .when {
         font-weight: 400;
       }
+      .credentials-column .award-row .role {
+        font-weight: 400;
+      }
       @media (max-width: 760px) {
         .credentials-layout {
           gap: 28px;
@@ -743,7 +747,7 @@
             <div class="kr">김예은</div>
             <p class="lede" data-i18n-html="hero.lede">
               사용자의 불편을 발견하고, 데이터와 기술로 해결하는 PM을 지향하는
-              김예은입니다. 설문과 인터뷰로 문제를 정의하고, 서비스 기획부터
+              김예은입니다. 데이터로 문제를 정의하고, 서비스 기획부터
               구현·운영·성과 분석까지 연결해 왔습니다. 사용자의 선택을 돕는
               제품을 만들고, 실제 행동과 데이터로 개선 방향을 검증합니다.
             </p>
@@ -759,10 +763,17 @@
               >
               <a
                 class="pill-btn"
-                href="assets/yeeun-kim-resume.pdf"
+                href="assets/Yeeun_Resume(v.261214).pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 >📄 Resume</a
+              >
+              <a
+                class="pill-btn"
+                href="https://www.linkedin.com/in/yeeun-kim-75359a288/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >💼 LinkedIn</a
               >
             </div>
           </div>
@@ -797,14 +808,27 @@
         <section id="education">
           <h2 data-i18n="education.title">학력</h2>
           <p>
-            건국대학교<br />컴퓨터공학부 / (다전공) 응용통계학과<br /><span
-              class="credential-date"
+            <strong>건국대학교</strong><br />컴퓨터공학부 / (다전공)
+            응용통계학과<br /><span class="credential-date"
               >[2022.03 ~ 2027.02 (졸업예정)]</span
             >
           </p>
         </section>
         <section id="experience">
           <h2 data-i18n="experience.simpleTitle">경력 및 주요 활동</h2>
+          <div class="activity-item">
+            <img
+              class="activity-logo"
+              src="assets/kyobo-securities.png"
+              alt="교보증권 로고"
+            />
+            <p>
+              <span data-i18n="experience.kyobo">교보증권</span><br />
+              <span class="credential-date" data-i18n="experience.kyobo.date"
+                >[2026.12 ~ 현재]</span
+              >
+            </p>
+          </div>
           <div class="activity-item">
             <img
               class="activity-logo"
@@ -1135,6 +1159,8 @@
     <script>
       const translations = {
         ko: {
+          'experience.kyobo': '교보증권',
+          'experience.kyobo.date': '[2026.12 ~ 현재]',
           'nav.label': '주요 메뉴',
           'nav.about': '소개',
           'nav.education': '학력',
@@ -1145,7 +1171,7 @@
           'hero.badge': 'Product Manager · 사용자 중심 서비스 기획',
           'hero.photo': '김예은 프로필 사진',
           'hero.lede':
-            '사용자의 불편을 발견하고, 데이터와 기술로 해결하는 PM을 지향하는 김예은입니다. 설문과 인터뷰로 문제를 정의하고, 서비스 기획부터 구현·운영·성과 분석까지 연결해 왔습니다. 사용자의 선택을 돕는 제품을 만들고, 실제 행동과 데이터로 개선 방향을 검증합니다.',
+            '사용자의 불편을 발견하고, 데이터와 기술로 해결하는 PM을 지향하는 김예은입니다. 데이터로 문제를 정의하고, 서비스 기획부터 구현·운영·성과 분석까지 연결해 왔습니다. 사용자의 선택을 돕는 제품을 만들고, 실제 행동과 데이터로 개선 방향을 검증합니다.',
           'focus.title': '지금 집중하는 것',
           'focus.one': 'LLM 기반 개인화 서비스 설계',
           'focus.two': '사용자 데이터 기반 의사결정',
@@ -1208,6 +1234,8 @@
           'certifications.title': '자격증',
         },
         en: {
+          'experience.kyobo': 'Kyobo Securities',
+          'experience.kyobo.date': '[Dec 2026 ~ Present]',
           'nav.label': 'Main navigation',
           'nav.about': 'About',
           'nav.education': 'Education',
@@ -1218,7 +1246,7 @@
           'hero.badge': 'Product Manager · User-centered Products',
           'hero.photo': 'Yeeun Kim profile photo',
           'hero.lede':
-            'I am Yeeun Kim, an aspiring Product Manager who turns user problems into solutions with data and technology. My projects connect surveys and interviews with product planning, implementation, operations, and performance analysis. I build products that help users make decisions and use real behavior and data to guide improvements.',
+            'I am Yeeun Kim, an aspiring Product Manager who turns user problems into solutions with data and technology. I define problems through data and connect product planning with implementation, operations, and performance analysis. I build products that help users make decisions and use real behavior and data to guide improvements.',
           'focus.title': 'What I Focus On',
           'focus.one': 'LLM-powered personalized services',
           'focus.two': 'Data-informed product decisions',
