@@ -1,9 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yeeun Kim</title>
+    <title>김예은 | Product Manager Portfolio</title>
+    <meta
+      name="description"
+      content="사용자 문제를 정의하고 데이터와 기술로 해결하는 김예은의 PM 포트폴리오. 서비스 기획부터 구현, 운영과 검증까지의 프로젝트를 소개합니다."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,12 +17,12 @@
     <style>
       :root {
         --bg: #ffffff;
-        --ink: #0f172a;
-        --ink-soft: #64748b;
-        --accent: #2563eb;
-        --accent-soft: #eff4ff;
-        --pill-bg: #f1f5f9;
-        --line: #e2e8f0;
+        --ink: #182c24;
+        --ink-soft: #687a70;
+        --accent: #306b55;
+        --accent-soft: #edf5f0;
+        --pill-bg: #f1f5f2;
+        --line: #dfe7e1;
         --sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
       }
 
@@ -140,7 +144,7 @@
         width: 7px;
         height: 7px;
         border-radius: 50%;
-        background: #22c55e;
+        background: #4f8a68;
       }
 
       .hero h1 {
@@ -297,11 +301,13 @@
         border: 1px solid var(--line);
         border-radius: 16px;
         padding: 22px 24px;
-        transition: box-shadow 0.15s ease, border-color 0.15s ease;
+        transition:
+          box-shadow 0.15s ease,
+          border-color 0.15s ease;
       }
       .card:hover {
         box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-        border-color: #d6deea;
+        border-color: #c4d6ca;
       }
       .card .when {
         font-size: 13px;
@@ -384,12 +390,14 @@
         border-radius: 16px;
         padding: 24px;
         margin-bottom: 0;
-        transition: box-shadow 0.15s ease, border-color 0.15s ease,
+        transition:
+          box-shadow 0.15s ease,
+          border-color 0.15s ease,
           transform 0.15s ease;
       }
       .project-card:hover {
         box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
-        border-color: #d6deea;
+        border-color: #c4d6ca;
         transform: translateY(-2px);
       }
       .project-card .top-row {
@@ -432,7 +440,10 @@
       }
 
       /* Awards */
-      .culture-award{white-space:normal;max-width:100%;}
+      .culture-award {
+        white-space: normal;
+        max-width: 100%;
+      }
       .award-row {
         display: flex;
         align-items: center;
@@ -524,6 +535,175 @@
         outline: 2px solid var(--accent);
         outline-offset: 2px;
       }
+
+      .featured-projects {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .featured-card {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0;
+        align-items: center;
+        padding: 28px;
+      }
+      .featured-copy {
+        min-width: 0;
+      }
+      .featured-card .top-row .title {
+        font-size: 23px;
+      }
+      .featured-card .award-chip {
+        white-space: normal;
+      }
+      .other-projects-title {
+        margin: 44px 0 20px;
+        font-size: 22px;
+      }
+      @media (max-width: 760px) {
+        .featured-card {
+          grid-template-columns: 1fr;
+          gap: 20px;
+          padding: 22px;
+        }
+      }
+
+      .credentials-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 40px;
+        border-top: 1px solid var(--line);
+      }
+      .credentials-column {
+        min-width: 0;
+      }
+      .credentials-column section {
+        padding: 36px 0;
+      }
+      .credentials-column section:first-child {
+        border-top: 0;
+      }
+      .credentials-column section > .wrap {
+        padding: 0;
+      }
+      .credentials-column .card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 20px;
+      }
+      .credentials-column .award-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .credentials-column .experience-main {
+        min-width: 0;
+      }
+      .credentials-column .org,
+      .credentials-column .name {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 760px) {
+        .credentials-layout {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+        .credentials-column + .credentials-column {
+          border-top: 1px solid var(--line);
+        }
+      }
+
+      .credentials-layout {
+        margin-top: 0;
+        padding-top: 32px;
+        padding-bottom: 40px;
+        gap: 48px;
+      }
+      .credentials-column section {
+        border: 0;
+        padding: 0;
+        margin-bottom: 28px;
+      }
+      .credentials-column section:last-child {
+        margin-bottom: 0;
+      }
+      .credentials-column h2 {
+        font-size: 21px;
+        color: var(--accent);
+        margin-bottom: 14px;
+      }
+      .credentials-column p {
+        font-size: 16px;
+        line-height: 1.7;
+        margin: 0 0 24px;
+      }
+      .credentials-column p:last-child {
+        margin-bottom: 0;
+      }
+      .credentials-column .credential-date {
+        color: var(--ink-soft);
+        font-size: 15px;
+      }
+      .credentials-column .card {
+        display: block;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: none;
+      }
+      .credentials-column .card:hover {
+        box-shadow: none;
+      }
+      .credentials-column .award-row {
+        padding: 0;
+        margin-bottom: 22px;
+        border: 0;
+        gap: 4px;
+      }
+      .credentials-column .award-row:last-child {
+        margin-bottom: 0;
+      }
+      .credentials-column .award-row .name {
+        font-weight: 500;
+        font-size: 15px;
+      }
+      .credentials-column .award-row .when {
+        font-weight: 400;
+      }
+      @media (max-width: 760px) {
+        .credentials-layout {
+          gap: 28px;
+        }
+        .credentials-column + .credentials-column {
+          border-top: 0;
+        }
+      }
+
+      .activity-item {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+      .activity-item:last-child {
+        margin-bottom: 0;
+      }
+      .activity-logo {
+        display: block;
+        flex: 0 0 56px;
+        width: 56px;
+        height: 56px;
+        object-fit: contain;
+        background: #fff;
+        border: 0;
+        border-radius: 0;
+        padding: 5px;
+      }
+      .credentials-column .activity-item p {
+        margin: 0;
+        min-width: 0;
+      }
     </style>
   </head>
   <body>
@@ -555,31 +735,17 @@
           <div class="hero-text">
             <div class="badge">
               <span class="dot"></span
-              ><span data-i18n="hero.badge">ML 엔지니어 · 건국대학교</span>
+              ><span data-i18n="hero.badge"
+                >Product Manager · 사용자 중심 서비스 기획</span
+              >
             </div>
             <h1>Yeeun Kim</h1>
             <div class="kr">김예은</div>
             <p class="lede" data-i18n-html="hero.lede">
-              안녕하세요! 현재
-              <a
-                href="https://sicte.konkuk.ac.kr/sicte/index.do"
-                target="_blank"
-                rel="noopener noreferrer"
-                >건국대학교 스마트ICT융합공학과</a
-              >
-              학부생입니다. 현재
-              <a
-                href="https://bkoh509.github.io/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >오병국 교수님</a
-              >의 지도를 받아 건국대학교
-              <a
-                href="https://gli.konkuk.ac.kr/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Graph &amp; Language Intelligence Lab</a
-              >에서 학부연구생으로 활동하고 있습니다.
+              사용자의 불편을 발견하고, 데이터와 기술로 해결하는 PM을 지향하는
+              김예은입니다. 설문과 인터뷰로 문제를 정의하고, 서비스 기획부터
+              구현·운영·성과 분석까지 연결해 왔습니다. 사용자의 선택을 돕는
+              제품을 만들고, 실제 행동과 데이터로 개선 방향을 검증합니다.
             </p>
             <div class="pill-links">
               <a class="pill-btn" href="mailto:yeeunkim512@gmail.com"
@@ -590,6 +756,13 @@
                 href="https://github.com/katekim512"
                 target="_blank"
                 >🐙 GitHub</a
+              >
+              <a
+                class="pill-btn"
+                href="assets/yeeun-kim-resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >📄 Resume</a
               >
             </div>
           </div>
@@ -602,8 +775,14 @@
               <img
                 src="./profile.jpg"
                 alt="Yeeun Kim"
-                onload="this.hidden=false;this.nextElementSibling.hidden=true"
-                onerror="this.hidden=true;this.nextElementSibling.hidden=false"
+                onload="
+                  this.hidden = false
+                  this.nextElementSibling.hidden = true
+                "
+                onerror="
+                  this.hidden = true
+                  this.nextElementSibling.hidden = false
+                "
                 hidden
               />
               <div class="initials">YK</div>
@@ -612,6 +791,284 @@
         </div>
       </div>
     </header>
+
+    <div class="credentials-layout wrap">
+      <div class="credentials-column">
+        <section id="education">
+          <h2 data-i18n="education.title">학력</h2>
+          <p>
+            건국대학교<br />컴퓨터공학부 / (다전공) 응용통계학과<br /><span
+              class="credential-date"
+              >[2022.03 ~ 2027.02 (졸업예정)]</span
+            >
+          </p>
+        </section>
+        <section id="experience">
+          <h2 data-i18n="experience.simpleTitle">경력 및 주요 활동</h2>
+          <div class="activity-item">
+            <img
+              class="activity-logo"
+              src="assets/gli.png"
+              alt="GLI Lab 로고"
+            />
+            <p>
+              GLI Lab 학부연구생<br /><span class="credential-date"
+                >[2025.08 ~ 2026.12]</span
+              >
+            </p>
+          </div>
+          <div class="activity-item">
+            <img
+              class="activity-logo"
+              src="assets/connecting-the-dots-v2.png"
+              alt="커넥팅더닷츠 로고"
+            />
+            <p>
+              커넥팅더닷츠 / 미래내일일경험<br /><span class="credential-date"
+                >[2026.07 ~ 2026.08]</span
+              >
+            </p>
+          </div>
+          <div class="activity-item">
+            <img class="activity-logo" src="assets/kusd.png" alt="KUSD 로고" />
+            <p>
+              KUSD (교내학생개발팀) / PM.Frontend<br /><span
+                class="credential-date"
+                >[2024.06 ~ 2024.12]</span
+              >
+            </p>
+          </div>
+        </section>
+        <section id="certifications">
+          <h2 data-i18n="certifications.title">자격증</h2>
+          <p>SQLD (2026.06)</p>
+        </section>
+      </div>
+      <div class="credentials-column">
+        <section id="awards">
+          <div class="wrap">
+            <h2 data-i18n="awards.title">수상</h2>
+            <div class="card" style="display: block; border-radius: 16px">
+              <div class="award-row">
+                <div>
+                  <div class="name" data-i18n="awards.capstone">
+                    2026 Future X Capstone Design Challenge 최우수상
+                  </div>
+                  <div class="role" data-i18n="awards.capstone.org">
+                    건국대학교 RISE 사업단
+                  </div>
+                </div>
+                <div class="when">2026.07.16</div>
+              </div>
+              <div class="award-row">
+                <div>
+                  <div class="name" data-i18n="awards.one">
+                    2024 문화체육관광 데이터 활용대회 최우수상
+                  </div>
+                  <div class="role" data-i18n="awards.one.org">
+                    한국문화관광연구원
+                  </div>
+                </div>
+                <div class="when">2024.12.05</div>
+              </div>
+              <div class="award-row">
+                <div>
+                  <div class="name" data-i18n="awards.two">
+                    2024 관광데이터 활용 공모전 우수상
+                  </div>
+                  <div class="role" data-i18n="awards.two.org">
+                    한국관광공사 × 카카오
+                  </div>
+                </div>
+                <div class="when">2024.11.19</div>
+              </div>
+              <div class="award-row">
+                <div>
+                  <div class="name" data-i18n="awards.three">
+                    2024 Epson Challenge 장려상
+                  </div>
+                  <div class="role" data-i18n="awards.three.org">한국엡손</div>
+                </div>
+                <div class="when">2024.06.29</div>
+              </div>
+              <div class="award-row">
+                <div>
+                  <div class="name" data-i18n="awards.four">
+                    2023 KU 메디컬 해커톤 장려상
+                  </div>
+                  <div class="role" data-i18n="awards.four.org">
+                    건국대학교SW중심사업단
+                  </div>
+                </div>
+                <div class="when">2023.10.20</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="eyebrow">Projects</div>
+        <h2 data-i18n="projects.featured">대표 프로젝트</h2>
+        <div class="featured-projects">
+          <a
+            class="project-card featured-card"
+            href="projects/child-expedition.html"
+          >
+            <div class="featured-copy">
+              <div class="top-row">
+                <span class="title" data-i18n="projects.expedition.title"
+                  >아이원정대찾기</span
+                >
+                <span class="award-chip" data-i18n="projects.expedition.award"
+                  >째각원정대 협업</span
+                >
+              </div>
+              <p class="desc" data-i18n="projects.expedition.desc">
+                1분 놀이 성향 테스트 · 맞춤 체험 추천 · 공유율 23% → 45%
+              </p>
+              <span class="view-more" data-i18n="projects.more"
+                >자세히 보기 →</span
+              >
+            </div></a
+          >
+          <a class="project-card featured-card" href="projects/bbobavoca.html">
+            <div class="featured-copy">
+              <div class="top-row">
+                <span class="title">뽑아보카</span>
+                <span class="award-chip" data-i18n="projects.bboba.award"
+                  >Epson Challenge 장려상</span
+                >
+              </div>
+              <p class="desc" data-i18n="projects.bboba.desc">
+                LLM 맞춤 단어 카드 생성 · Epson 프린터 연동
+              </p>
+              <span class="view-more" data-i18n="projects.more"
+                >자세히 보기 →</span
+              >
+            </div></a
+          >
+          <a class="project-card featured-card" href="projects/kumap.html">
+            <div class="featured-copy">
+              <div class="top-row">
+                <span class="title">KUMAP</span>
+                <span class="award-chip" data-i18n="projects.kumap.award"
+                  >사업화 및 배포</span
+                >
+              </div>
+              <p class="desc" data-i18n="projects.kumap.desc">
+                전공역량 기반 학업 로드맵 · 탐색 단계 67% 축소 · 실제 배포
+              </p>
+              <span class="view-more" data-i18n="projects.more"
+                >자세히 보기 →</span
+              >
+            </div></a
+          >
+        </div>
+        <h3 class="other-projects-title" data-i18n="projects.other">
+          기타 프로젝트
+        </h3>
+        <div class="project-grid">
+          <a class="project-card" href="projects/log-anomaly-detection.html">
+            <div class="top-row">
+              <span class="title" data-i18n="projects.log.title"
+                >로그 이상탐지 모델 설계</span
+              >
+              <span class="award-chip" data-i18n="projects.log.award"
+                >연구 및 논문</span
+              >
+            </div>
+            <p class="desc" data-i18n="projects.log.desc">
+              의미·빈도 복합 임베딩 기반 로그 이상탐지 · LogBERT 성능 개선
+            </p>
+            <span class="view-more" data-i18n="projects.more"
+              >자세히 보기 →</span
+            >
+          </a>
+          <a class="project-card" href="projects/ai-learning.html">
+            <div class="top-row">
+              <span class="title">아이러닝</span>
+              <span class="award-chip" data-i18n="projects.ilearning.award"
+                >관광데이터 공모전 우수상</span
+              >
+            </div>
+            <p class="desc" data-i18n="projects.ilearning.desc">
+              AI 맞춤 역사 교육여행 · 공공 데이터 연동 · 일정 관리
+            </p>
+            <span class="view-more" data-i18n="projects.more"
+              >자세히 보기 →</span
+            >
+          </a>
+          <a
+            class="project-card"
+            href="https://github.com/katekim512/LLapport.git"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="top-row">
+              <span class="title">LLapport</span>
+              <span class="award-chip" data-i18n="projects.llapport.award"
+                >메디컬 해커톤 장려상</span
+              >
+            </div>
+            <p class="desc" data-i18n="projects.llapport.desc">
+              뇌졸중 조기진단 지원 서비스
+            </p>
+          </a>
+          <a
+            class="project-card"
+            href="https://github.com/katekim512/Conicorn.git"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="top-row"><span class="title">Coinicorn</span></div>
+            <p class="desc" data-i18n="projects.coinicorn.desc">
+              해외 가상화폐 뉴스 번역
+            </p>
+          </a>
+          <a class="project-card" href="projects/possg.html">
+            <div class="top-row"><span class="title">포쓱 (PoSSG)</span></div>
+            <p class="desc" data-i18n="projects.possg.desc">
+              AI 포트폴리오 자동 생성 · 맞춤 직무·취업 로드맵 추천
+            </p>
+            <span class="view-more" data-i18n="projects.more"
+              >자세히 보기 →</span
+            >
+          </a>
+          <a class="project-card" href="projects/storyon.html">
+            <div class="top-row">
+              <span class="title">스토리온 (StoryON)</span>
+            </div>
+            <p class="desc" data-i18n="projects.storyon.desc">
+              AR 기반 참여형 동화책 · 능동적 학습 경험
+            </p>
+            <span class="view-more" data-i18n="projects.more"
+              >자세히 보기 →</span
+            >
+          </a>
+          <a class="project-card" href="projects/culture-data.html">
+            <div class="top-row">
+              <span class="title" data-i18n="projects.culture.title"
+                >불균형을 기회로</span
+              >
+              <span
+                class="award-chip culture-award"
+                data-i18n="projects.culture.award"
+                >2024 문화체육관광 데이터 활용대회 최우수상</span
+              >
+            </div>
+            <p class="desc" data-i18n="projects.culture.desc">
+              전라권 문화활동 불균형 분석 · 지역 군집화 · 맞춤 정책 제안
+            </p>
+            <span class="view-more" data-i18n="projects.more"
+              >자세히 보기 →</span
+            >
+          </a>
+        </div>
+      </div>
+    </section>
 
     <section id="focus">
       <div class="wrap">
@@ -628,72 +1085,6 @@
           <div class="focus-pill">
             <span class="ico">🧪</span
             ><span data-i18n="focus.three">실험 중심 문제 해결</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education">
-      <div class="wrap">
-        <div class="eyebrow">Education</div>
-        <h2 data-i18n="education.title">학력</h2>
-        <div class="card-list">
-          <div class="card">
-            <div class="when" data-i18n="date.university">2022.03 — 현재</div>
-            <div>
-              <div class="org" data-i18n="education.konkuk">건국대학교</div>
-              <div class="role" data-i18n="education.major">
-                컴퓨터공학부 / 응용통계학과
-              </div>
-            </div>
-          </div>
-          <div class="card">
-            <div class="when">2019.03 — 2022.02</div>
-            <div>
-              <div class="org" data-i18n="education.highschool">
-                숙명여자고등학교
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="wrap">
-        <div class="eyebrow">Experience</div>
-        <h2 data-i18n="experience.title">경력</h2>
-        <div class="card-list">
-          <div class="card">
-            <div class="when" data-i18n="date.research">2025.08 — 현재</div>
-            <div class="experience-main">
-              <div class="experience-logo">
-                <img
-                  src="assets/gli.png"
-                  alt="Graph &amp; Language Intelligence Lab 로고"
-                />
-              </div>
-              <div>
-                <div class="org">Graph &amp; Language Intelligence Lab</div>
-                <div class="role" data-i18n="experience.researcher">
-                  건국대학교 · 학부연구생
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card">
-            <div class="when">2024.06 — 2024.12</div>
-            <div class="experience-main">
-              <div class="experience-logo">
-                <img src="assets/kusd.png" alt="KU Student Developer 로고" />
-              </div>
-              <div>
-                <div class="org" data-i18n="experience.devteam">
-                  건국대 학생개발팀
-                </div>
-                <div class="role" data-i18n="experience.member">팀원</div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -730,190 +1121,10 @@
       </div>
     </section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="eyebrow">Projects</div>
-        <h2 data-i18n="projects.title">프로젝트</h2>
-
-        <div class="project-grid">
-          <a class="project-card" href="projects/child-expedition.html">
-            <div class="top-row">
-              <span class="title" data-i18n="projects.expedition.title">아이원정대찾기</span>
-              <span class="award-chip" data-i18n="projects.expedition.award">째각원정대 협업</span>
-            </div>
-            <p class="desc" data-i18n="projects.expedition.desc">1분 놀이 성향 테스트 · 맞춤 체험 추천 · 공유율 23% → 45%</p>
-            <span class="view-more" data-i18n="projects.more">자세히 보기 →</span>
-          </a>
-          <a class="project-card" href="projects/log-anomaly-detection.html">
-            <div class="top-row">
-              <span class="title" data-i18n="projects.log.title"
-                >로그 이상탐지 모델 설계</span
-              >
-              <span class="award-chip" data-i18n="projects.log.award"
-                >연구 및 논문</span
-              >
-            </div>
-            <p class="desc" data-i18n="projects.log.desc">의미·빈도 복합 임베딩 기반 로그 이상탐지 · LogBERT 성능 개선</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-
-          <a class="project-card" href="projects/bbobavoca.html">
-            <div class="top-row">
-              <span class="title">뽑아보카</span>
-              <span class="award-chip" data-i18n="projects.bboba.award"
-                >Epson Challenge 장려상</span
-              >
-            </div>
-            <p class="desc" data-i18n="projects.bboba.desc">LLM 맞춤 단어 카드 생성 · Epson 프린터 연동</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-
-          <a class="project-card" href="projects/kumap.html">
-            <div class="top-row">
-              <span class="title">KUMAP</span>
-              <span class="award-chip" data-i18n="projects.kumap.award"
-                >사업화 및 배포</span
-              >
-            </div>
-            <p class="desc" data-i18n="projects.kumap.desc">전공역량 기반 학업 로드맵 · 탐색 단계 67% 축소 · 실제 배포</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-
-          <a class="project-card" href="projects/ai-learning.html">
-            <div class="top-row">
-              <span class="title">아이러닝</span>
-              <span class="award-chip" data-i18n="projects.ilearning.award"
-                >관광데이터 공모전 우수상</span
-              >
-            </div>
-            <p class="desc" data-i18n="projects.ilearning.desc">AI 맞춤 역사 교육여행 · 공공 데이터 연동 · 일정 관리</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-
-          <a
-            class="project-card"
-            href="https://github.com/katekim512/LLapport.git"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="top-row">
-              <span class="title">LLapport</span>
-              <span class="award-chip" data-i18n="projects.llapport.award"
-                >메디컬 해커톤 장려상</span
-              >
-            </div>
-            <p class="desc" data-i18n="projects.llapport.desc">뇌졸중 조기진단 지원 서비스</p>
-          </a>
-
-          <a
-            class="project-card"
-            href="https://github.com/katekim512/Conicorn.git"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="top-row"><span class="title">Coinicorn</span></div>
-            <p class="desc" data-i18n="projects.coinicorn.desc">해외 가상화폐 뉴스 번역</p>
-          </a>
-
-          <a class="project-card" href="projects/possg.html">
-            <div class="top-row"><span class="title">포쓱 (PoSSG)</span></div>
-            <p class="desc" data-i18n="projects.possg.desc">AI 포트폴리오 자동 생성 · 맞춤 직무·취업 로드맵 추천</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-
-          <a class="project-card" href="projects/storyon.html">
-            <div class="top-row">
-              <span class="title">스토리온 (StoryON)</span>
-            </div>
-            <p class="desc" data-i18n="projects.storyon.desc">AR 기반 참여형 동화책 · 능동적 학습 경험</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-
-          <a class="project-card" href="projects/culture-data.html">
-            <div class="top-row">
-              <span class="title" data-i18n="projects.culture.title"
-                >불균형을 기회로</span
-              >
-              <span class="award-chip culture-award" data-i18n="projects.culture.award">2024 문화체육관광 데이터 활용대회 최우수상</span>
-            </div>
-            <p class="desc" data-i18n="projects.culture.desc">전라권 문화활동 불균형 분석 · 지역 군집화 · 맞춤 정책 제안</p>
-            <span class="view-more" data-i18n="projects.more"
-              >자세히 보기 →</span
-            >
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="awards">
-      <div class="wrap">
-        <div class="eyebrow">Awards</div>
-        <h2 data-i18n="awards.title">수상</h2>
-        <div class="card" style="display: block; border-radius: 16px">
-          <div class="award-row">
-            <div>
-              <div class="name" data-i18n="awards.capstone">2026 Future X Capstone Design Challenge 최우수상</div>
-              <div class="role" data-i18n="awards.capstone.org">건국대학교 RISE 사업단</div>
-            </div>
-            <div class="when">2026.07.16</div>
-          </div>
-          <div class="award-row">
-            <div>
-            <div class="name" data-i18n="awards.one">
-              2024 문화체육관광 데이터 활용대회 최우수상
-            </div>
-            <div class="role" data-i18n="awards.one.org">한국문화관광연구원</div>
-            </div>
-            <div class="when">2024.12.05</div>
-          </div>
-          <div class="award-row">
-            <div>
-            <div class="name" data-i18n="awards.two">
-              2024 관광데이터 활용 공모전 우수상
-            </div>
-            <div class="role" data-i18n="awards.two.org">한국관광공사 × 카카오</div>
-            </div>
-            <div class="when">2024.11.19</div>
-          </div>
-          <div class="award-row">
-            <div>
-            <div class="name" data-i18n="awards.three">
-              2024 Epson Challenge 장려상
-            </div>
-            <div class="role" data-i18n="awards.three.org">한국엡손</div>
-            </div>
-            <div class="when">2024.06.29</div>
-          </div>
-          <div class="award-row">
-            <div>
-            <div class="name" data-i18n="awards.four">
-              2023 KU 메디컬 해커톤 장려상
-            </div>
-            <div class="role" data-i18n="awards.four.org">건국대학교SW중심사업단</div>
-            </div>
-            <div class="when">2023.10.20</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="scholarships">
       <div class="wrap">
-        <div class="eyebrow">Scholarships</div>
         <h2 data-i18n="scholarships.title">장학금</h2>
-        <div class="card" style="display:block">
+        <div class="card" style="display: block">
           <div class="name">Konkuk University, 2024 Spring · 2024 Fall</div>
         </div>
       </div>
@@ -931,10 +1142,10 @@
           'nav.skills': '기술',
           'nav.projects': '프로젝트',
           'nav.awards': '수상',
-          'hero.badge': 'ML 엔지니어 · 건국대학교',
+          'hero.badge': 'Product Manager · 사용자 중심 서비스 기획',
           'hero.photo': '김예은 프로필 사진',
           'hero.lede':
-            '안녕하세요! 현재 <a href="https://cse.konkuk.ac.kr/cse/index.do" target="_blank" rel="noopener noreferrer">건국대학교 컴퓨터공학부</a> 학부생입니다. 현재 <a href="https://bkoh509.github.io/" target="_blank" rel="noopener noreferrer">오병국 교수님</a>의 지도를 받아 건국대학교 <a href="https://gli.konkuk.ac.kr/" target="_blank" rel="noopener noreferrer">Graph &amp; Language Intelligence Lab</a>에서 학부연구생으로 활동하고 있습니다.',
+            '사용자의 불편을 발견하고, 데이터와 기술로 해결하는 PM을 지향하는 김예은입니다. 설문과 인터뷰로 문제를 정의하고, 서비스 기획부터 구현·운영·성과 분석까지 연결해 왔습니다. 사용자의 선택을 돕는 제품을 만들고, 실제 행동과 데이터로 개선 방향을 검증합니다.',
           'focus.title': '지금 집중하는 것',
           'focus.one': 'LLM 기반 개인화 서비스 설계',
           'focus.two': '사용자 데이터 기반 의사결정',
@@ -944,23 +1155,26 @@
           'education.major': '컴퓨터공학부 / 응용통계학과',
           'education.highschool': '숙명여자고등학교',
           'date.university': '2022.03 — 현재',
-          'date.research': '2025.08 — 현재',
+          'date.research': '2025.08 — 2026.12',
           'experience.title': '경력',
+          'experience.simpleTitle': '경력 및 주요 활동',
           'experience.researcher': '건국대학교 · 학부연구생',
           'experience.devteam': '건국대 학생개발팀',
           'experience.member': '팀원',
           'skills.title': '기술 스택',
           'projects.title': '프로젝트',
+          'projects.featured': '대표 프로젝트',
+          'projects.other': '기타 프로젝트',
           'projects.expedition.title': '아이원정대찾기',
           'projects.expedition.award': '째각원정대 협업',
-          'projects.expedition.desc': '1분 놀이 성향 테스트 · 맞춤 체험 추천 · 공유율 23% → 45%',
+          'projects.expedition.desc':
+            '1분 놀이 성향 테스트 · 맞춤 체험 추천 · 공유율 23% → 45%',
           'projects.log.title': '로그 이상탐지 모델 설계',
           'projects.log.award': '연구 및 논문',
           'projects.log.desc':
             '의미·빈도 복합 임베딩 기반 로그 이상탐지 · LogBERT 성능 개선',
           'projects.bboba.award': 'Epson Challenge 장려상',
-          'projects.bboba.desc':
-            'LLM 맞춤 단어 카드 생성 · Epson 프린터 연동',
+          'projects.bboba.desc': 'LLM 맞춤 단어 카드 생성 · Epson 프린터 연동',
           'projects.kumap.award': '사업화 및 배포',
           'projects.kumap.desc':
             '전공역량 기반 학업 로드맵 · 탐색 단계 67% 축소 · 실제 배포',
@@ -969,14 +1183,13 @@
             'AI 맞춤 역사 교육여행 · 공공 데이터 연동 · 일정 관리',
           'projects.llapport.award': '메디컬 해커톤 장려상',
           'projects.llapport.desc': '뇌졸중 조기진단 지원 서비스',
-          'projects.coinicorn.desc':
-            '해외 가상화폐 뉴스 번역',
+          'projects.coinicorn.desc': '해외 가상화폐 뉴스 번역',
           'projects.possg.desc':
             'AI 포트폴리오 자동 생성 · 맞춤 직무·취업 로드맵 추천',
-          'projects.storyon.desc':
-            'AR 기반 참여형 동화책 · 능동적 학습 경험',
+          'projects.storyon.desc': 'AR 기반 참여형 동화책 · 능동적 학습 경험',
           'projects.culture.title': '불균형을 기회로',
-          'projects.culture.award': '2024 문화체육관광 데이터 활용대회 최우수상',
+          'projects.culture.award':
+            '2024 문화체육관광 데이터 활용대회 최우수상',
           'projects.culture.desc':
             '전라권 문화활동 불균형 분석 · 지역 군집화 · 맞춤 정책 제안',
           'projects.more': '자세히 보기 →',
@@ -992,6 +1205,7 @@
           'awards.four': '2023 KU 메디컬 해커톤 장려상',
           'awards.four.org': '건국대학교SW중심사업단',
           'scholarships.title': '장학금',
+          'certifications.title': '자격증',
         },
         en: {
           'nav.label': 'Main navigation',
@@ -1001,10 +1215,10 @@
           'nav.skills': 'Skills',
           'nav.projects': 'Projects',
           'nav.awards': 'Awards',
-          'hero.badge': 'ML Engineer · Konkuk University',
+          'hero.badge': 'Product Manager · User-centered Products',
           'hero.photo': 'Yeeun Kim profile photo',
           'hero.lede':
-            'Hello! I am currently an undergraduate student in the <a href="https://sicte.konkuk.ac.kr/sicte/index.do" target="_blank" rel="noopener noreferrer">Department of Smart ICT Convergence Engineering</a> at <a href="https://www.konkuk.ac.kr/" target="_blank" rel="noopener noreferrer">Konkuk University</a>. I am also working as an undergraduate researcher at the <a href="https://gli.konkuk.ac.kr/" target="_blank" rel="noopener noreferrer">Graph &amp; Language Intelligence Lab</a>, Konkuk University, advised by Prof. <a href="https://bkoh509.github.io/" target="_blank" rel="noopener noreferrer">Byungkook Oh</a>.',
+            'I am Yeeun Kim, an aspiring Product Manager who turns user problems into solutions with data and technology. My projects connect surveys and interviews with product planning, implementation, operations, and performance analysis. I build products that help users make decisions and use real behavior and data to guide improvements.',
           'focus.title': 'What I Focus On',
           'focus.one': 'LLM-powered personalized services',
           'focus.two': 'Data-informed product decisions',
@@ -1015,17 +1229,21 @@
             'Computer Science and Engineering / Applied Statistics',
           'education.highschool': 'Sookmyung Girls’ High School',
           'date.university': 'Mar 2022 — Present',
-          'date.research': 'Aug 2025 — Present',
+          'date.research': 'Aug 2025 — Dec 2026',
           'experience.title': 'Experience',
+          'experience.simpleTitle': 'Experience & Activities',
           'experience.researcher':
             'Konkuk University · Undergraduate Researcher',
           'experience.devteam': 'Konkuk University Student Development Team',
           'experience.member': 'Team Member',
           'skills.title': 'Tech Stack',
           'projects.title': 'Projects',
+          'projects.featured': 'Featured Projects',
+          'projects.other': 'Other Projects',
           'projects.expedition.title': 'Find Your Child’s Expedition',
           'projects.expedition.award': 'Tictoc Expedition Collaboration',
-          'projects.expedition.desc': 'One-minute play-style quiz · Personalized activities · Share rate 23% → 45%',
+          'projects.expedition.desc':
+            'One-minute play-style quiz · Personalized activities · Share rate 23% → 45%',
           'projects.log.title': 'Log Anomaly Detection Model',
           'projects.log.award': 'Research & Paper',
           'projects.log.desc':
@@ -1041,8 +1259,7 @@
           'projects.ilearning.desc':
             'AI history-learning trips · Public data integration · Itinerary planning',
           'projects.llapport.award': 'Medical Hackathon Honorable Mention',
-          'projects.llapport.desc':
-            'Early stroke detection support',
+          'projects.llapport.desc': 'Early stroke detection support',
           'projects.coinicorn.desc':
             'International cryptocurrency news translation',
           'projects.possg.desc':
@@ -1050,23 +1267,27 @@
           'projects.storyon.desc':
             'Interactive AR storybooks · Active learning',
           'projects.culture.title': 'Turning Imbalance into Opportunity',
-          'projects.culture.award': '2024 Culture, Sports & Tourism Data Competition · Top Excellence Award',
+          'projects.culture.award':
+            '2024 Culture, Sports & Tourism Data Competition · Top Excellence Award',
           'projects.culture.desc':
             'Cultural participation gap analysis · Regional clustering · Tailored policy proposals',
           'projects.more': 'View details →',
           'awards.title': 'Awards',
-          'awards.capstone': 'Top Excellence Award, 2026 Future X Capstone Design Challenge',
+          'awards.capstone':
+            'Top Excellence Award, 2026 Future X Capstone Design Challenge',
           'awards.capstone.org': 'Konkuk University RISE Project Group',
           'awards.one.org': 'Korea Culture & Tourism Institute',
           'awards.two.org': 'Korea Tourism Organization × Kakao',
           'scholarships.title': 'Scholarships',
+          'certifications.title': 'Certifications',
           'awards.one':
             'Top Excellence Award, 2024 Culture, Sports & Tourism Data Utilization Competition',
           'awards.two': 'Excellence Award, 2024 Tourism Data Competition',
           'awards.three': 'Honorable Mention, 2024 Epson Challenge',
           'awards.three.org': 'Epson Korea',
           'awards.four': 'Honorable Mention, 2023 KU Medical Hackathon',
-          'awards.four.org': 'Konkuk University SW-Centered University Project Group',
+          'awards.four.org':
+            'Konkuk University SW-Centered University Project Group',
         },
       }
 
